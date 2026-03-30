@@ -1,0 +1,101 @@
+/* Style général */
+body {
+  background-color: rgb(230, 230, 230);
+  color: rgb(30, 30, 30);
+  font-family: Courier;
+  text-align: center;
+}
+
+/* Container centré */
+.container {
+  width: 700px;
+  margin: 60px auto;
+}
+
+/* Cards améliorées */
+.card {
+  background: white;
+  padding: 40px;
+  margin: 25px 0;
+  border-radius: 15px; /* + arrondi */
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08); /* + doux */
+  transition: all 0.3s ease; /* animation */
+}
+
+/* Effet au survol */
+.card:hover {
+  transform: translateY(-5px); /* effet flottant */
+  box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+}
+
+/* Titre principal */
+h1 {
+  color: #ff0119;
+  font-family: Helvetica;
+  font-weight: 800;
+  letter-spacing: 5px;
+  font-size: 28px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+/* Sous-titres */
+h2 {
+  color: #333333;
+  font-family: Helvetica;
+  font-weight: 600;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+/* Image améliorée */
+img {
+  width: 150px;
+  border-radius: 50%;
+  border: 5px solid #f0f0f0; /* contour léger */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  margin: 20px 0;
+}
+
+/* Paragraphes */
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Liens */
+a {
+  text-decoration: none;
+  color: #ff0119;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: black;
+}
+
+/* Réseaux sociaux */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+ul li {
+  display: inline-block;
+  margin: 10px;
+}
+
+/* Icônes améliorées */
+ul li i {
+  font-size: 30px;
+  color: #ff0119;
+  transition: all 0.3s ease;
+}
+
+/* Hover icônes */
+ul li i:hover {
+  color: black;
+  transform: scale(1.2);
+}
